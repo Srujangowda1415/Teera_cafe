@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g_exp-atmosphere.svg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#182D29"/>
+      <stop offset="52%" stop-color="#28423B"/>
+      <stop offset="100%" stop-color="#101E1B"/>
+    </linearGradient>
+    <radialGradient id="r_exp-atmosphere.svg" cx="55%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#D8C7A3" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#101E1B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g_exp-atmosphere.svg)"/>
+  <rect width="800" height="1000" fill="url(#r_exp-atmosphere.svg)"/>
+  
+    <circle cx="400" cy="460" r="145" fill="#D8C7A3" opacity="0.22"/>
+    <rect x="366" y="410" width="68" height="106" rx="6" fill="#182D29" stroke="#D8C7A3" stroke-width="2.5"/>
+    <rect x="378" y="426" width="44" height="74" rx="2" fill="#F5F0E6" opacity="0.9"/>
+    <ellipse cx="400" cy="462" rx="11" ry="18" fill="#B77C53"/>
+    <circle cx="170" cy="520" r="65" fill="#B77C53" opacity="0.18"/>
+    <circle cx="640" cy="510" r="55" fill="#D8C7A3" opacity="0.16"/>
+    <rect x="0" y="700" width="800" height="300" fill="#142521"/>
+    
+</svg>

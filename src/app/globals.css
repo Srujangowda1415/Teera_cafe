@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --teera-forest: #182d29;
+  --teera-ivory: #f5f0e6;
+  --teera-sand: #d8c7a3;
+  --teera-earth: #9b7652;
+  --teera-copper: #b77c53;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-teera-forest: var(--teera-forest);
+  --color-teera-ivory: var(--teera-ivory);
+  --color-teera-sand: var(--teera-sand);
+  --color-teera-earth: var(--teera-earth);
+  --color-teera-copper: var(--teera-copper);
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-kannada: var(--font-noto-kannada), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--teera-ivory);
+  color: var(--teera-forest);
+  overflow-x: clip;
+}
+
+/* Subtle water-inspired grain texture utility */
+.water-texture {
+  background-image: radial-gradient(
+      rgba(24, 45, 41, 0.04) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(183, 124, 83, 0.03) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f0e6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8c7a3;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9b7652;
 }

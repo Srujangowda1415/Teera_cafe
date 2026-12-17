@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="storyBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8C7A3"/>
+      <stop offset="32%" stop-color="#B77C53"/>
+      <stop offset="60%" stop-color="#2B463F"/>
+      <stop offset="100%" stop-color="#182D29"/>
+    </linearGradient>
+    <radialGradient id="storyGlow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#D8C7A3" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#storyBg)"/>
+  <rect width="800" height="1000" fill="url(#storyGlow)"/>
+
+  <!-- Distant Shore -->
+  <path d="M0,410 Q220,380 420,405 T800,390 L800,435 L0,435 Z" fill="#182D29" opacity="0.75"/>
+
+  <!-- Concentric Water Ripples (Nadi Teera) -->
+  <g fill="none" stroke="#F5F0E6" stroke-opacity="0.25">
+    <ellipse cx="400" cy="640" rx="110" ry="26" stroke-width="1.5"/>
+    <ellipse cx="400" cy="640" rx="190" ry="44" stroke-width="1.2" stroke-opacity="0.2"/>
+    <ellipse cx="400" cy="640" rx="280" ry="66" stroke-width="1" stroke-opacity="0.14"/>
+    <ellipse cx="400" cy="640" rx="370" ry="88" stroke-width="0.8" stroke-opacity="0.09"/>
+  </g>
+
+  <!-- Riverbank Stones -->
+  <ellipse cx="170" cy="870" rx="140" ry="54" fill="#152623"/>
+  <ellipse cx="290" cy="915" rx="120" ry="42" fill="#1B302C"/>
+  <ellipse cx="110" cy="940" rx="160" ry="60" fill="#111E1C"/>
+
+  <!-- Reeds Silhouette -->
+  <g stroke="#182D29" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M680,1000 Q655,820 620,660"/>
+    <path d="M710,1000 Q700,840 685,690"/>
+    <path d="M740,1000 Q750,860 765,730"/>
+  </g>
+</svg>

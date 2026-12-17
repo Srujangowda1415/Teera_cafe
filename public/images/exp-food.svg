@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g_exp-food.svg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#9B7652"/>
+      <stop offset="52%" stop-color="#5E4A39"/>
+      <stop offset="100%" stop-color="#182D29"/>
+    </linearGradient>
+    <radialGradient id="r_exp-food.svg" cx="55%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g_exp-food.svg)"/>
+  <rect width="800" height="1000" fill="url(#r_exp-food.svg)"/>
+  
+    <rect x="0" y="640" width="800" height="360" fill="#3B2B1E"/>
+    <ellipse cx="400" cy="660" rx="220" ry="62" fill="#D8C7A3" opacity="0.9"/>
+    <ellipse cx="400" cy="656" rx="175" ry="46" fill="#F5F0E6"/>
+    <ellipse cx="400" cy="654" rx="115" ry="30" fill="#9B7652" opacity="0.45"/>
+    <circle cx="585" cy="480" r="56" fill="#B77C53" opacity="0.75"/>
+    <rect x="552" y="445" width="66" height="145" rx="8" fill="#F5F0E6" fill-opacity="0.22" stroke="#D8C7A3" stroke-width="2"/>
+    <path d="M554,515 Q585,525 616,515 L616,582 Q585,590 554,582 Z" fill="#B77C53" opacity="0.85"/>
+    
+</svg>

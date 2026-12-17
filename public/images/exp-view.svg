@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g_exp-view.svg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#28423B"/>
+      <stop offset="52%" stop-color="#B77C53"/>
+      <stop offset="100%" stop-color="#182D29"/>
+    </linearGradient>
+    <radialGradient id="r_exp-view.svg" cx="55%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g_exp-view.svg)"/>
+  <rect width="800" height="1000" fill="url(#r_exp-view.svg)"/>
+  
+    <circle cx="440" cy="400" r="58" fill="#F5F0E6" opacity="0.82"/>
+    <path d="M0,450 Q220,415 440,445 T800,430 L800,480 L0,480 Z" fill="#182D29" opacity="0.72"/>
+    <rect x="0" y="480" width="800" height="520" fill="#182D29" opacity="0.68"/>
+    <ellipse cx="440" cy="540" rx="130" ry="12" fill="#D8C7A3" opacity="0.45"/>
+    <ellipse cx="440" cy="600" rx="180" ry="10" fill="#B77C53" opacity="0.35"/>
+    <line x1="0" y1="780" x2="800" y2="780" stroke="#D8C7A3" stroke-opacity="0.5" stroke-width="3"/>
+    <rect x="0" y="782" width="800" height="218" fill="#122320"/>
+    
+</svg>

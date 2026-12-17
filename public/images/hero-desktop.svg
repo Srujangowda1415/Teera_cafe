@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182D29"/>
+      <stop offset="35%" stop-color="#2B463F"/>
+      <stop offset="68%" stop-color="#9B7652"/>
+      <stop offset="100%" stop-color="#D8C7A3"/>
+    </linearGradient>
+    <radialGradient id="sunD" cx="68%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.95"/>
+      <stop offset="22%" stop-color="#D8C7A3" stop-opacity="0.62"/>
+      <stop offset="58%" stop-color="#B77C53" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lakeD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B77C53" stop-opacity="0.88"/>
+      <stop offset="30%" stop-color="#5E5245" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#1F3832"/>
+      <stop offset="100%" stop-color="#122320"/>
+    </linearGradient>
+    <radialGradient id="lanternGlowD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#D8C7A3" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#B77C53" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurD" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="blurSoftD" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="580" fill="url(#skyD)"/>
+  <rect width="1920" height="680" fill="url(#sunD)"/>
+
+  <!-- Sun -->
+  <circle cx="1310" cy="525" r="78" fill="#F5F0E6" opacity="0.8" filter="url(#blurD)"/>
+  <circle cx="1310" cy="525" r="46" fill="#FFFDF8" opacity="0.94"/>
+
+  <!-- Distant Shoreline Hills -->
+  <path d="M0,555 Q340,490 740,535 T1420,515 T1920,540 L1920,585 L0,585 Z" fill="#1E3631" opacity="0.58"/>
+  <path d="M0,568 Q480,535 960,560 T1920,552 L1920,588 L0,588 Z" fill="#182D29" opacity="0.86"/>
+
+  <!-- Lake -->
+  <rect x="0" y="582" width="1920" height="310" fill="url(#lakeD)"/>
+
+  <!-- Reflections -->
+  <g opacity="0.72" filter="url(#blurD)">
+    <ellipse cx="1310" cy="602" rx="180" ry="10" fill="#F5F0E6" opacity="0.65"/>
+    <ellipse cx="1305" cy="630" rx="240" ry="9" fill="#D8C7A3" opacity="0.55"/>
+    <ellipse cx="1318" cy="662" rx="170" ry="8" fill="#D8C7A3" opacity="0.44"/>
+    <ellipse cx="1296" cy="700" rx="255" ry="8" fill="#B77C53" opacity="0.42"/>
+    <ellipse cx="1312" cy="742" rx="150" ry="6" fill="#D8C7A3" opacity="0.32"/>
+    <ellipse cx="1304" cy="788" rx="190" ry="5" fill="#B77C53" opacity="0.24"/>
+  </g>
+
+  <!-- Water Ripples -->
+  <g stroke="#D8C7A3" stroke-opacity="0.14" stroke-width="1.5" fill="none">
+    <path d="M120,645 Q520,638 920,648 T1780,642"/>
+    <path d="M60,715 Q480,708 980,718 T1840,712"/>
+    <path d="M220,795 Q640,788 1080,798 T1760,792"/>
+  </g>
+
+  <!-- Rooftop Terrace & Glass Railing -->
+  <rect x="0" y="810" width="1920" height="85" fill="#F5F0E6" fill-opacity="0.06"/>
+  <line x1="0" y1="810" x2="1920" y2="810" stroke="#D8C7A3" stroke-opacity="0.45" stroke-width="3"/>
+
+  <!-- Terrace Deck -->
+  <rect x="0" y="892" width="1920" height="188" fill="#132421"/>
+
+  <!-- Warm Lanterns along terrace -->
+  <circle cx="1520" cy="885" r="110" fill="url(#lanternGlowD)" filter="url(#blurSoftD)"/>
+  <rect x="1500" y="854" width="40" height="58" rx="3" fill="#182D29" stroke="#D8C7A3" stroke-width="1.8"/>
+  <rect x="1507" y="862" width="26" height="42" rx="2" fill="#F5F0E6" opacity="0.9"/>
+
+  <circle cx="1140" cy="895" r="85" fill="url(#lanternGlowD)" filter="url(#blurSoftD)"/>
+  <rect x="1126" y="872" width="28" height="44" rx="2" fill="#182D29" stroke="#D8C7A3" stroke-width="1.5"/>
+  <rect x="1131" y="878" width="18" height="32" rx="1" fill="#F5F0E6" opacity="0.85"/>
+
+  <!-- Pergola Framing Top Left -->
+  <rect x="0" y="0" width="1920" height="24" fill="#111F1C" opacity="0.7"/>
+  <rect x="110" y="0" width="26" height="1080" fill="#111F1C" opacity="0.5"/>
+</svg>

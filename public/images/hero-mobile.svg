@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#182D29"/>
+      <stop offset="28%" stop-color="#28423B"/>
+      <stop offset="58%" stop-color="#9B7652"/>
+      <stop offset="82%" stop-color="#B77C53"/>
+      <stop offset="100%" stop-color="#D8C7A3"/>
+    </linearGradient>
+    <radialGradient id="sunM" cx="56%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.92"/>
+      <stop offset="22%" stop-color="#D8C7A3" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#B77C53" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lakeM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B77C53" stop-opacity="0.85"/>
+      <stop offset="25%" stop-color="#6B5A48" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#213B35"/>
+      <stop offset="100%" stop-color="#122320"/>
+    </linearGradient>
+    <radialGradient id="lanternGlowM" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#D8C7A3" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#B77C53" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="blurMed" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="900" height="820" fill="url(#skyM)"/>
+  <rect width="900" height="900" fill="url(#sunM)"/>
+
+  <!-- Sun Orb -->
+  <circle cx="504" cy="705" r="76" fill="#F5F0E6" opacity="0.82" filter="url(#blurMed)"/>
+  <circle cx="504" cy="705" r="48" fill="#FFFDF8" opacity="0.92"/>
+
+  <!-- Distant Hills & Treeline -->
+  <path d="M0,745 Q180,695 390,730 T740,715 T900,735 L900,790 L0,790 Z" fill="#1E3631" opacity="0.55"/>
+  <path d="M0,765 Q240,730 480,758 T900,750 L900,795 L0,795 Z" fill="#182D29" opacity="0.82"/>
+
+  <!-- Calm Lake -->
+  <rect x="0" y="785" width="900" height="475" fill="url(#lakeM)"/>
+
+  <!-- Shimmering Golden-Hour Water Reflections -->
+  <g opacity="0.72" filter="url(#blurMed)">
+    <ellipse cx="504" cy="810" rx="140" ry="12" fill="#F5F0E6" opacity="0.65"/>
+    <ellipse cx="500" cy="842" rx="175" ry="10" fill="#D8C7A3" opacity="0.55"/>
+    <ellipse cx="512" cy="878" rx="125" ry="8" fill="#D8C7A3" opacity="0.45"/>
+    <ellipse cx="492" cy="918" rx="190" ry="9" fill="#B77C53" opacity="0.45"/>
+    <ellipse cx="508" cy="962" rx="115" ry="7" fill="#D8C7A3" opacity="0.35"/>
+    <ellipse cx="495" cy="1010" rx="150" ry="6" fill="#B77C53" opacity="0.28"/>
+    <ellipse cx="505" cy="1060" rx="95" ry="5" fill="#D8C7A3" opacity="0.22"/>
+  </g>
+
+  <!-- Subtle Water Ripples -->
+  <g stroke="#D8C7A3" stroke-opacity="0.16" stroke-width="1.5" fill="none">
+    <path d="M80,860 Q260,854 420,862 T820,858"/>
+    <path d="M40,940 Q300,932 540,942 T870,936"/>
+    <path d="M110,1030 Q350,1022 610,1032 T840,1028"/>
+    <path d="M60,1120 Q290,1114 520,1122 T860,1116"/>
+  </g>
+
+  <!-- Rooftop Terrace Glass Balustrade -->
+  <rect x="0" y="1140" width="900" height="120" fill="#F5F0E6" fill-opacity="0.06"/>
+  <line x1="0" y1="1140" x2="900" y2="1140" stroke="#D8C7A3" stroke-opacity="0.45" stroke-width="3"/>
+  <line x1="0" y1="1144" x2="900" y2="1144" stroke="#182D29" stroke-opacity="0.6" stroke-width="2"/>
+
+  <!-- Teak Rooftop Floor & Foreground Table -->
+  <rect x="0" y="1255" width="900" height="345" fill="#132421"/>
+  <path d="M0,1255 L900,1255 L900,1600 L0,1600 Z" fill="#182D29" opacity="0.85"/>
+  <!-- Foreground Teak Table Edge -->
+  <path d="M520,1360 L900,1315 L900,1600 L440,1600 Z" fill="#3B2B1E"/>
+  <path d="M520,1360 L900,1315 L900,1330 L525,1374 Z" fill="#9B7652" opacity="0.55"/>
+
+  <!-- Warm Brass Table Lantern -->
+  <circle cx="715" cy="1285" r="120" fill="url(#lanternGlowM)" filter="url(#blurSoft)"/>
+  <rect x="693" y="1252" width="44" height="66" rx="4" fill="#182D29" stroke="#D8C7A3" stroke-width="2"/>
+  <rect x="701" y="1262" width="28" height="46" rx="2" fill="#F5F0E6" opacity="0.88"/>
+  <ellipse cx="715" cy="1285" rx="8" ry="14" fill="#B77C53"/>
+  <path d="M688,1252 L715,1235 L742,1252 Z" fill="#182D29" stroke="#D8C7A3" stroke-width="1.5"/>
+
+  <!-- Botanical Foliage Silhouette on Left -->
+  <g fill="#0F1E1B" opacity="0.92">
+    <path d="M-20,1600 C30,1420 70,1320 150,1210 C110,1330 85,1440 70,1600 Z"/>
+    <path d="M0,1520 C70,1390 140,1310 225,1265 C155,1345 100,1430 45,1560 Z"/>
+    <path d="M-10,1380 C45,1280 95,1210 140,1150 C105,1240 65,1320 20,1420 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g_gallery-6.svg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#B77C53"/>
+      <stop offset="52%" stop-color="#9B7652"/>
+      <stop offset="100%" stop-color="#182D29"/>
+    </linearGradient>
+    <radialGradient id="r_gallery-6.svg" cx="55%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#182D29" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g_gallery-6.svg)"/>
+  <rect width="800" height="1000" fill="url(#r_gallery-6.svg)"/>
+  
+    <path d="M0,520 Q200,480 400,515 T800,495 L800,1000 L0,1000 Z" fill="#182D29" opacity="0.78"/>
+    <circle cx="380" cy="390" r="54" fill="#F5F0E6" opacity="0.85"/>
+    <ellipse cx="380" cy="580" rx="120" ry="10" fill="#D8C7A3" opacity="0.45"/>
+    
+</svg>
