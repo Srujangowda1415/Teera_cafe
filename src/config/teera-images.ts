@@ -21,8 +21,8 @@ export const teeraImages = {
       isStockReference: true,
     },
     mobile: {
-      src: "https://images.unsplash.com/photo-1547991476-3ac613673c46?auto=format&fit=crop&w=900&h=1600&q=85",
-      alt: "Warm golden-hour sunset reflecting over tranquil lake waters (illustrative reference)",
+      src: "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&h=1600&q=85",
+      alt: "Open-air lakeside rooftop dining terrace overlooking calm water at golden hour (illustrative reference)",
       isStockReference: true,
     },
   },

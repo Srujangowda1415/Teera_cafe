@@ -32,11 +32,11 @@ export interface ExperiencePillar {
 export const teeraConfig = {
   brand: {
     name: "TEERA",
-    fullName: "TEERA RESTO CAFE",
+    fullName: "TEERA RESTO CAFE — Lakeside Heaven",
     kannadaName: "ತೀರ",
     kannadaPhrase: "ನದಿ ತೀರ",
     kannadaTransliteration: "Nadi Teera",
-    eyebrow: "ROOFTOP LAKEVIEW DINING · BENGALURU",
+    eyebrow: "LAKESIDE HEAVEN · ROOFTOP DINING",
     heroHeading: "A Little Closer to the View.",
     heroSubheading:
       "Discover beautiful evenings, delicious food, and unforgettable moments at Teera.",
@@ -360,12 +360,11 @@ export const teeraConfig = {
       isConfigured: false,
     },
     maps: {
-      isConfigured: false,
-      // Keyless Google Maps embed defaulting to Bengaluru; replace `q=` with Teera's exact coordinates or place name in src/config/teera.ts
+      isConfigured: true,
       embedUrl:
-        "https://maps.google.com/maps?q=Bengaluru,+Karnataka&t=&z=12&ie=UTF8&iwloc=&output=embed",
+        "https://maps.google.com/maps?q=TEERA+RESTO+CAFE-+Lakeside+Heaven&t=&z=15&ie=UTF8&iwloc=&output=embed",
       directionsUrl:
-        "https://www.google.com/maps/search/?api=1&query=Bengaluru,+Karnataka",
+        "https://www.google.com/search?kgmid=/g/11p3854zdp&q=TEERA+RESTO+CAFE-+Lakeside+Heaven",
     },
   },
 } as const;
